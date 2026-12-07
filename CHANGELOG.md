@@ -2,6 +2,13 @@
 
 * Docs: lead with Cinc and split contributor docs ([#41](https://github.com/test-kitchen/kitchen-opennebula/pull/41)) ([eb0a0ba](https://github.com/test-kitchen/kitchen-opennebula/commit/eb0a0ba))
 
+## [0.4.1](https://github.com/test-kitchen/kitchen-opennebula/compare/kitchen-opennebula/v0.4.0...kitchen-opennebula/v0.4.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* allow Test Kitchen 5 ([100f256](https://github.com/test-kitchen/kitchen-opennebula/commit/100f256b51d0c1bda241d0783b61b1a1d5e7d706))
+
 ## [0.4.0](https://github.com/test-kitchen/kitchen-opennebula/compare/kitchen-opennebula/v0.3.0...kitchen-opennebula/v0.4.0) (2026-08-24)
 
 
